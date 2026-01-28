@@ -1,0 +1,5 @@
+CustomerID,CustomerName,Country,SalesRepID
+C001,Auto World,USA,E01
+C002,Mini Classics,UK,E02
+C003,Diecast Hub,India,E01
+C004,Speed Models,Germany,E03
